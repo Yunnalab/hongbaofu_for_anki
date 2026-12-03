@@ -11764,7 +11764,7 @@
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "lightning": {
-    "meaning_hash": "eea48057178defac2228d31554b9b5bb",
+    "meaning_hash": "3f49ace3b87d7d5887c935325962a6f3",
     "mnemonic_hash": "efc3bd323a42386eb532caa33f80444e"
   },
   "pioneer": {
@@ -15340,11 +15340,11 @@
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "forehead": {
-    "meaning_hash": "7d566290e1cf75e3d68967005d733c0b",
+    "meaning_hash": "4c7298eb1600871f9d647618515960ce",
     "mnemonic_hash": "8b06f230c81814647e7be51ea68ef670"
   },
   "foreign": {
-    "meaning_hash": "7d6a88d35d09094b2d7d6c8173013f74",
+    "meaning_hash": "3f72c8df1365376678d4391619bb1f07",
     "mnemonic_hash": "872bbce8bb55b7bbd3e17f2cf2f5c46d"
   },
   "foreigner": {
@@ -15360,7 +15360,7 @@
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "loop": {
-    "meaning_hash": "3c546d73ea0f5c011d43cf429a9c3351",
+    "meaning_hash": "3d7a826d23dc3add5ec25518228dd5df",
     "mnemonic_hash": "da0cfdbb6e3665a483b563162fe59209"
   },
   "loose": {
@@ -15400,7 +15400,7 @@
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "auld": {
-    "meaning_hash": "c66f8e71a77fecd8baf9b731ba4343d1",
+    "meaning_hash": "b11479cede9a93a75c4ca26af7c3706d",
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "pretext": {
@@ -15428,7 +15428,7 @@
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "rib": {
-    "meaning_hash": "667154d92369c4df851876995ce56d0e",
+    "meaning_hash": "c253ecff15f0e57ae7166ae4412690ca",
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "ribbon": {
@@ -15436,7 +15436,7 @@
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "riddle": {
-    "meaning_hash": "6cd5d5704b1d3330076c41cf0f00adcc",
+    "meaning_hash": "593d4a18efe6ca6d872f2539a1d0d2be",
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "ridge": {
@@ -15520,7 +15520,7 @@
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "transparent": {
-    "meaning_hash": "d40398a1fdd392332d67ef1290e75704",
+    "meaning_hash": "d3715abf4eee9b9ce20a51154559f5af",
     "mnemonic_hash": "36785a898058c0c68a9ac586364e4657"
   },
   "intact": {
@@ -15600,7 +15600,7 @@
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "auction": {
-    "meaning_hash": "2accd91bc59bef46994650623a5429f1",
+    "meaning_hash": "0f2d27bba86a21e41e8e5367f2089fbf",
     "mnemonic_hash": "133282bd5ee9c872b8b594bc74bb9c46"
   },
   "audience": {
@@ -15608,7 +15608,7 @@
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "audio": {
-    "meaning_hash": "2ce52173af63eeccf0f425e1ac1ec777",
+    "meaning_hash": "e4bf7851e5776452e57336646868001b",
     "mnemonic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "audit": {
